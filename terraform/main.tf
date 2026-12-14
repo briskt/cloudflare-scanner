@@ -5,7 +5,6 @@ locals {
 data "aws_caller_identity" "this" {}
 
 # Role for Continuous Deployment using CDK
-
 resource "aws_iam_role" "cd" {
   description = "for GitHub Actions to deploy ${var.github_repository}"
   name        = "${var.app_name}-cd"
