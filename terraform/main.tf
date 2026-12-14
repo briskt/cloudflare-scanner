@@ -2,7 +2,9 @@ locals {
   aws_account = data.aws_caller_identity.this.account_id
 }
 
-data "aws_caller_identity" "this" {}
+data "aws_caller_identity" "this" {
+
+}
 
 # Role for Continuous Deployment using CDK
 resource "aws_iam_role" "cd" {
